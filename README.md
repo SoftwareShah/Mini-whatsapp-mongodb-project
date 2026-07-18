@@ -151,8 +151,7 @@ http://localhost:3000/chats
 ## 🙋‍♂️ Author
 
 **Your Name**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/shah-alam-miyan-b94420324/) | [GitHub](https://github.com/SoftwareShah/)
 
 ---
 
