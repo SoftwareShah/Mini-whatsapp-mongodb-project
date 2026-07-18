@@ -1,0 +1,144 @@
+body {
+    background: linear-gradient(45deg, rgb(2, 2, 78), rgb(1, 1, 123));
+
+
+}
+
+.chat {
+    background: linear-gradient(-45deg, rgb(2, 2, 70), rgb(1, 1, 123));
+    padding: 20px;
+    border-radius: 16px;
+    display: inline-block;
+    border: 1px solid rgb(79, 79, 100);
+    max-width: 400px;
+
+}
+
+.msg {
+    background: linear-gradient(45deg, rgb(2, 2, 70), rgb(1, 1, 123));
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    border: 1px solid rgb(79, 79, 174);
+    margin-top: 20px;
+    text-align: justify;
+
+}
+
+.sender {
+    font-weight: bold;
+    color: white;
+    line-height: 0;
+
+}
+
+.receiver {
+    color: gray;
+
+
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+    
+   
+
+
+}
+
+.heading h3 {
+    color: white;
+    
+}
+
+.heading button {
+    background-color: rgb(0, 80, 255);
+    border: none;
+    padding: 6px 15px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.del-edit {
+    display: flex;
+    gap: 20px;
+    margin: 4px 8px;
+    
+
+
+}
+
+.del-edit button {
+    color: white;
+    background-color: rgb(8, 8, 128);
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+    background-color: transparent;
+    border: 1px solid grey;
+}
+
+.time {
+    color: white;
+}
+
+.divider {
+    border: 1px solid rgb(79, 79, 100);
+
+
+}
+
+.divider-top{
+    border: 1px solid rgb(255, 255, 210);
+    margin: 10px;
+    
+
+}
+
+
+.send {
+    line-height: 0;
+    color: rgba(255, 255, 255, 0.5);
+
+}
+
+
+.top {
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.top img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, blue, white);
+
+}
+
+
+.chat-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin-top: 40px;
+
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(to right, rgba(2,2,78,0.8), rgba(1,1,123,0.8));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 12px 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}

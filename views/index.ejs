@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Whatsapp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="heading">
+            <h3>All chats!</h3>
+            <form method="GET" action="/chats/new">
+                <button>New Chat</button>
+            </form>
+
+
+        </div>
+        <hr class=" divider-top">
+    </div>
+
+</body>
+
+</html>
+
+<div class="chat-container">
+
+    <% for(let chat of chats){ %>
+
+        <div class="chat">
+            <div class="top">
+                <img src="/Assets/image.png">
+
+                <div>
+                    <p class="sender">From : <%= chat.from %>
+                    </p>
+                    <p class="send">Sent</p>
+                </div>
+            </div>
+
+
+
+            <div class="msg">
+                <p>
+                    <%=chat.message %>
+                </p>
+                <div class="del-edit">
+                    <form method="GET" action="/chats/<%= chat._id %>/edit">
+                        <button>edit</button>
+                    </form>
+                    <form method="POST" action="/chats/<%= chat._id %>?_method=DELETE">
+                        <button>delete</button>
+                    </form>
+                </div>
+
+            </div>
+            <p class="receiver">Received by <%=chat.to%>
+            </p>
+            <hr class="divider">
+            <p class="time">
+                <%=chat.created_at.toString().split(" ")[4] %></p>
+        <p class=" time">
+                    <%= chat.created_at.toString().split(" ").slice(0,4).join(" - ") %>
+        </p>
+
+
+    </div>
+    <br> <br>
+
+    <% } %>
+</div>
